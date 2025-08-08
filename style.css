@@ -1,0 +1,143 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 80vh;
+  object-fit: cover;
+  filter: brightness(90%);
+}
+
+/* Card Styling with 3D Effect */
+.card {
+  border: none;
+  perspective: 1000px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card:hover {
+  transform: scale(1.05) rotateY(5deg);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+/* Modals */
+.modal-content {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content h2 {
+  font-weight: 700;
+  color: #1c1c1c;
+}
+
+.modal-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Discount Banner */
+.discount-banner {
+  background-size: cover;
+  background-position: center;
+  height: 320px;
+  position: relative;
+}
+
+.discount-banner .overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+
+.discount-banner h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px #000;
+}
+
+/* Footer */
+footer {
+  background-color: #0d0d0d;
+  color: #ccc;
+}
+
+footer h5 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+footer textarea {
+  resize: none;
+}
+
+footer small {
+  color: #999;
+}
+
+/* Buttons */
+.btn-dark:hover {
+  background-color: #222 !important;
+}
+
+.btn-light:hover {
+  background-color: #eee !important;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 300px;
+  }
+
+  .card {
+    margin-bottom: 1rem;
+  }
+
+  .discount-banner h2 {
+    font-size: 1.4rem;
+  }
+}
